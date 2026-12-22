@@ -1,5 +1,3 @@
-import utils.transport
-import utils.session
 Programming_questions={
    "1. What is Encapsulation? ":"C",
    "2. A PHP scripting block always starts with___________ and ends with ___________ respectively. : ":"D",
